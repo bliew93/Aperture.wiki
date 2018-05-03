@@ -9,14 +9,14 @@ password_digest | string    | not null
 session_token   | string    | not null, indexed, unique
 location_id     | integer   | not null, indexed
 
-## Follows
+## follows
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
 user_id         | integer   | not null, indexed, unique
 followee_id     | integer   | not null, indexed
 
-## Photos
+## photos
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
@@ -27,7 +27,7 @@ views           | integer   | not null
 location_id     | integer   | not null
 
 
-## Location
+## location
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
