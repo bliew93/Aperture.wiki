@@ -22,6 +22,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
 user_id         | integer   | not null, indexed, unique
+image_url       | string    | not null (stored in AWS S3)
 body            | string    | not null
 category        | string    | not null, indexed
 views           | integer   | not null
