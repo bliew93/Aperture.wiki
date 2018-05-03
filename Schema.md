@@ -25,7 +25,7 @@ body            | string    | not null
 category        | string    | not null, indexed
 views           | integer   | not null
 location_id     | integer   | not null
-
+heart           | boolean   | not null, default: false
 
 ## location
 column name     | data type | details
