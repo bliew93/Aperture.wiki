@@ -1,1 +1,32 @@
 Routes
+
+
+---
+# Aperture Routes
+
+## Frontend Routes
++ `/login`
++ `/signup`
++ `/feed` - photo feed, homepage
++ `/users/:userId` - user profile
++ `/photo/new` - upload a photo
++ `/photo/:photoId` - photo show
++ `/photo/:photoId/edit` - update a photo
+---
+
+## API Endpoints
+
+### `users`
++ `GET /api/users` - returns the user information for the User Search feature
++ `POST /api/users` - sign up
+
+### `photo`
++ `GET /api/photo` - returns relevant photo 
++ `GET /api/photo/:id` - returns photo
++ `POST /api/photo` - creates a photo
++ `PATCH /api/photo/:id` - edit a photo
++ `DELETE /api/photo/:id` - remove a photo
+
+### `likes`
++ `POST /api/likes` - like a photo
++ `DELETE /api/likes` - unlike a photo
