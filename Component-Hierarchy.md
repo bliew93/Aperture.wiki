@@ -1,10 +1,10 @@
 # Component Hierarchy
 
 ## Profile Page
-![Profile Page](https://imgur.com/0eLtGwp)
+![Profile Page](https://imgur.com/0eLtGwp.png)
 
 ## Home Feed
-![Home Feed](https://imgur.com/6yF14IN)
+![Home Feed](https://imgur.com/6yF14IN.png)
 
 ## Upload Photo
-![Upload Photo](https://imgur.com/LHu4Eoq)
+![Upload Photo](https://i.imgur.com/LHu4Eoq.png)
