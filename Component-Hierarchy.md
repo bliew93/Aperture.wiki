@@ -1,5 +1,3 @@
-# Component Hierarchy
-
 ## Profile Page
 ![Profile Page](https://imgur.com/0eLtGwp.png)
 
