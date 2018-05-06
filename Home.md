@@ -1,5 +1,5 @@
 Welcome to the Aperture wiki!
-
+[BIOS HERE]
 # Aperture Design Documents
 Aperture Live
 
