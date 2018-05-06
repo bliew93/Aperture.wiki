@@ -24,7 +24,11 @@ image_url       | string    | not null (stored in AWS S3)
 title           | string    | not null
 body            | string    | not null
 
-
-
+## comments
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+photo_id        | integer   | not null, indexed
+body            | text      | not null
 
 
