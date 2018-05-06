@@ -1,3 +1,17 @@
+# React Component Hierarchy with Wireframes
+## Functional Component Hierarchy
+* Root
+  * App
+    * NavBar
+    * MainPage
+
+# NavBar
+* NavBar
+  * Components:
+    * SessionButtonsContainer + SessionButtons
+      * State: session
+
+# MainPage
 ## Splash Page
 ![Splash Page](https://i.imgur.com/Myw58UM.png)
 
