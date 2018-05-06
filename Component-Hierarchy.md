@@ -9,3 +9,6 @@
 
 ## Upload Photo
 ![Upload Photo](https://i.imgur.com/LHu4Eoq.png)
+
+## Show Photo
+![Show Photo](https://i.imgur.com/Flr83Yd.png)
