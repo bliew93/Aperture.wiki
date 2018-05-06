@@ -28,6 +28,10 @@ Routes
 + `PATCH /api/photo/:id` - edit a photo
 + `DELETE /api/photo/:id` - remove a photo
 
+### `comment`
++ `GET /api/photo/:id/comments` - returns comments for specific photo
++ `POST /api/photo/:id/comments` - creates a comment
+
 ### `follow`
 + `POST /api/follow` - follow a user
 + `DELETE /api/follow` - unfollow a user
