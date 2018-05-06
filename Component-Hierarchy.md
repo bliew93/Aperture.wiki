@@ -6,10 +6,10 @@
     * MainPage
 
 # NavBar
-* NavBar
+* ``NavBar``
   * Components:
-    * SessionButtonsContainer + SessionButtons
-      * State: session
+    * ``SessionButtonsContainer`` + ``SessionButtons``
+      * State: ``session``
 
 # MainPage
 ## Splash Page
