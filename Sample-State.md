@@ -7,19 +7,15 @@ Sample State
   entities: {
     users: {
       1: {
-        id: 1,
-        username: "fotoluvrl0l",
+        id: 1
+        username: "fotoluvrl0l"
         avatar_img: "https://i.imgur.com/wEpuWH2.jpg"
+        followee_ids: [2,3,4,5,6,9,7,8]
       },
-  follows: {
-    1: {
-      user_id: 1
-      followee_ids: [2,3,4,5,6,9,7,8]
-    }
-  },
   photos: {
     1:{
       user_id: 1
+      title: "Cool Picture"
       body: "This is a most excellent picture"
       categroy: "food"
       view: 234234
@@ -27,5 +23,4 @@ Sample State
   },
   session: { id: 34 }
 }
-```
 ```
