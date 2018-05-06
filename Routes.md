@@ -5,6 +5,7 @@ Routes
 # Aperture Routes
 
 ## Frontend Routes
++ `/` - Splash Page
 + `/login`
 + `/signup`
 + `/feed` - photo feed, homepage
