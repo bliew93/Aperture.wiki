@@ -6,7 +6,6 @@ column name     | data type | details
 id              | integer   | not null, primary key
 username        | string    | not null, indexed, unique
 password_digest | string    | not null
-avatar_img      | string    | not null
 session_token   | string    | not null, indexed, unique
 
 ## follows
@@ -22,10 +21,8 @@ column name     | data type | details
 id              | integer   | not null, primary key
 user_id         | integer   | not null, indexed, unique
 image_url       | string    | not null (stored in AWS S3)
+title           | string    | not null
 body            | string    | not null
-category        | string    | not null, indexed
-views           | integer   | not null
-heart           | boolean   | not null, default: false
 
 
 
