@@ -28,6 +28,11 @@ Routes
 + `PATCH /api/photo/:id` - edit a photo
 + `DELETE /api/photo/:id` - remove a photo
 
-### `likes`
-+ `POST /api/likes` - like a photo
-+ `DELETE /api/likes` - unlike a photo
+### `follow`
++ `POST /api/follow` - follow a user
++ `DELETE /api/follow` - unfollow a user
+
+### `session`
++ `POST /api/session/` - creates a new session with specified user
++ `DELETE /api/session/` - delete current session
+
