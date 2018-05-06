@@ -17,8 +17,6 @@ Sample State
       user_id: 1
       title: "Cool Picture"
       body: "This is a most excellent picture"
-      categroy: "food"
-      view: 234234
     }
   },
   session: { id: 34 }
