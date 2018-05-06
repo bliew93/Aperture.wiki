@@ -24,3 +24,6 @@ Aperture, a 500px clone, is an online photography community and marketplace that
     * Users have a page indicating their number of followers and followees 
     * Users have a dashboard of their own photos
     * Logged in users can edit their own profile page
+
+7. **Production Readme**
+    * To be created...
