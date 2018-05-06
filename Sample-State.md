@@ -9,8 +9,7 @@ Sample State
       1: {
         id: 1,
         username: "fotoluvrl0l",
-        avatar_img: "https://i.imgur.com/wEpuWH2.jpg",
-        location_id: 1
+        avatar_img: "https://i.imgur.com/wEpuWH2.jpg"
       },
   follows: {
     1: {
@@ -24,8 +23,6 @@ Sample State
       body: "This is a most excellent picture"
       categroy: "food"
       view: 234234
-      location_id: 1
-      heart: true
     }
   },
   session: { id: 34 }
