@@ -1,3 +1,6 @@
+## Splash Page
+![Splash Page](https://i.imgur.com/Myw58UM.png)
+
 ## Profile Page
 ![Profile Page](https://imgur.com/0eLtGwp.png)
 
