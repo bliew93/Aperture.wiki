@@ -22,7 +22,6 @@ Routes
 + `POST /api/users` - sign up
 
 ### `photo`
-+ `GET /api/photo` - returns relevant photo 
 + `GET /api/photo/:id` - returns photo
 + `POST /api/photo` - creates a photo
 + `PATCH /api/photo/:id` - edit a photo
