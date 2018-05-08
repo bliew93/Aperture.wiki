@@ -18,15 +18,15 @@ Sample State
         user_id: 1,
         title: "Cool Picture",
         body: "This is a most excellent picture",
-      }
-    },
+      },
+    comments: {
+      id: 1,
+      photo_id: 1,
+      body: "Stuff"
+    }
+  },
   session: {
     id: 34
-  },
-  comments: {
-    id: 1,
-    photo_id: 1,
-    body: "Stuff"
   }
 }
 ```
