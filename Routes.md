@@ -28,12 +28,11 @@ Routes
 + `DELETE /api/photo/:id` - remove a photo
 
 ### `comment`
-+ `GET /api/photo/:id/comments` - returns comments for specific photo
 + `POST /api/photo/:id/comments` - creates a comment
 
 ### `follow`
-+ `POST /api/follow` - follow a user
-+ `DELETE /api/follow` - unfollow a user
++ `POST /api/photo/:photoId/follow` - follow a user
++ `DELETE /api/photo/:photoId/follow` - unfollow a user
 
 ### `session`
 + `POST /api/session/` - creates a new session with specified user
