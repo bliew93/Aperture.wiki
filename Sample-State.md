@@ -20,9 +20,11 @@ Sample State
         body: "This is a most excellent picture",
       },
     comments: {
-      id: 1,
-      photo_id: 1,
-      body: "Stuff"
+      1:{
+        id: 1,
+        photo_id: 1,
+        body: "Stuff"
+      }
     }
   },
   session: {
