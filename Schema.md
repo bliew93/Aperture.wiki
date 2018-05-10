@@ -19,10 +19,10 @@ followee_id     | integer   | not null, indexed
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-user_id         | integer   | not null, indexed, unique
-image_url       | string    | not null (stored in AWS S3)
+user_id         | integer   | not null, indexed
+image_url       | string    | not null (stored in AWS S3), unique
 title           | string    | not null
-body            | string    | not null
+body            | string    |
 
 ## comments
 column name     | data type | details
